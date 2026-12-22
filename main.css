@@ -1,4 +1,4 @@
-*/ :root {
+:root {
   --yellow: #ffc600;
   --black: #272727;
 }
@@ -39,7 +39,6 @@ body {
   -moz-background-size: cover;
   -o-background-size: cover;
   background-size: cover;
-  overflow: hidden;
 }
 
 h1 {
@@ -50,8 +49,14 @@ h1 {
   font-family: 'Comic-Sans';
 }
 .hero-image {
-  width: 107%;
-  margin-left: -14px;
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin-inline: auto;
+}
+#img-caption {
+  text-align: center;
+  padding: 0.5rem;
 }
 .catch-phrase {
   font-style: italic;
@@ -66,7 +71,8 @@ h1 {
 .logo {
   z-index: 98;
   height: 216px;
-  width: 154px;
+  width: 100%;
+  max-width: 154px;
   background-size: 111%;
   background-position: center;
   -webkit-transition: all ease 0.3s;
@@ -77,14 +83,11 @@ h1 {
 }
 .logo:hover {
   z-index: 99;
-  height: 260px/2;
-  width: 180px/2;
   -webkit-box-shadow: 10px 10px 5px 0px rgba(0, 0, 0, 0.75);
   -moz-box-shadow: 10px 10px 5px 0px rgba(0, 0, 0, 0.75);
   box-shadow: 10px 10px 5px 0px rgba(0, 0, 0, 0.75);
 }
 .logos {
-  height: 237px;
 }
 
 .spacex,
@@ -111,7 +114,7 @@ h1 {
 }
 
 .right-page {
-  margin-left: -30px;
+  padding-inline: 25px;
 }
 
 .left-page {
@@ -138,6 +141,7 @@ h1 {
   }
   .logos {
     display: flex;
+    flex-wrap: wrap;
   }
 }
 

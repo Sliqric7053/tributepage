@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
     <!-- The below 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
     <meta charset="utf-8" />
@@ -20,42 +20,39 @@
       integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u"
       crossorigin="anonymous"
     />
-    <script
-      src="https://code.jquery.com/jquery-3.1.0.min.js"
-      integrity="sha256-cCueBR6CsyA4/9szpPfrX3s49M9vUU5BgtiJj06wt/s="
-      crossorigin="anonymous"
-    ></script>
+
   </head>
   <body>
-    <section class="section">
+    <main id="main" class="section">
       <div class="container-fluid">
         <div class="row">
-          <div class="col-md-6 col-xs-12 left-page">
-            <img class="hero-image" src="https://tinyurl.com/y3ydxcaa" />
+          <div id="img-div" class="col-md-6 col-xs-12 left-page">
+            <img id="image" class="hero-image" src="https://tinyurl.com/y3ydxcaa" alt="Portrait of Elon Musk" />
+            <p id="img-caption">Elon Musk at The Summit in 2013.</p>
           </div>
           <div class="col-md-6 col-xs-12 right-page">
             <div class="row">
-              <h1 class="text-center hero-name">Elon Musk</h1>
+              <h1 id="title" class="text-center hero-name">Elon Musk</h1>
               <h4 class="text-center catch-phrase">
                 “Any product that needs a manual to work is broken”
               </h4>
             </div>
-            <div class="row bio">
+            <div id="tribute-info" class="row bio">
               <h4>
                 Elon Reeve Musk (/ˈiːlɒn ˈmʌsk/; born June 28, 1971) is a South
                 African-born Canadian-American business magnate, engineer,
                 inventor and investor. He is the founder, CEO and CTO of
-                <a href="http://www.spacex.com/about" target="_blank">SpaceX</a
+                <a href="http://www.spacex.com/about" target="_blank" rel="noopener noreferrer">SpaceX</a
                 >; co-founder, CEO and product architect of
-                <a href="https://www.teslamotors.com/about" target="_blank"
+                <a href="https://www.teslamotors.com/about" target="_blank" rel="noopener noreferrer"
                   >Tesla Motors</a
                 >; chairman of
-                <a href="http://www.solarcity.com/" target="_blank">SolarCity</a
+                <a href="http://www.solarcity.com/" target="_blank" rel="noopener noreferrer">SolarCity</a
                 >, co-chairman of
-                <a href="https://en.wikipedia.org/wiki/OpenAI" target="_blank"
+                <a href="https://en.wikipedia.org/wiki/OpenAI" target="_blank" rel="noopener noreferrer"
                   >OpenAI</a
                 >; co-founder of Zip2; and co-founder of
-                <a href="https://www.paypal.com/" target="_blank">PayPal</a>. As
+                <a href="https://www.paypal.com/" target="_blank" rel="noopener noreferrer">PayPal</a>. As
                 of April 2019, he has an estimated net worth of US$20.6 billion,
                 making him the 40th richest person in the world.
               </h4>
@@ -65,22 +62,22 @@
             </div>
             <div class="row logos">
               <div class="col-md-3 col-xs-6 ">
-                <a href="https://youtu.be/ujX6CuRELFE" target="_blank"
+                <a href="https://youtu.be/ujX6CuRELFE" target="_blank" rel="noopener noreferrer"
                   ><div class=" logo spacex"></div
                 ></a>
               </div>
               <div class="col-md-3 col-xs-6 ">
-                <a href="https://youtu.be/RTZdzFCmIgs" target="_blank"
+                <a href="https://youtu.be/RTZdzFCmIgs" target="_blank" rel="noopener noreferrer"
                   ><div class="logo tesla"></div
                 ></a>
               </div>
               <div class="col-md-3 col-xs-6">
-                <a href="https://youtu.be/zMl-82L3LqQ" target="_blank"
+                <a href="https://youtu.be/zMl-82L3LqQ" target="_blank" rel="noopener noreferrer"
                   ><div class="logo solarcity"></div
                 ></a>
               </div>
               <div class="col-md-3 col-xs-6 ">
-                <a href="https://youtu.be/sLq3yWJQ6aQ?t=34" target="_blank"
+                <a href="https://youtu.be/sLq3yWJQ6aQ?t=34" target="_blank" rel="noopener noreferrer"
                   ><div class="logo paypal"></div
                 ></a>
               </div>
@@ -89,8 +86,9 @@
               <div class="col-md-9 "></div>
               <div class="learn-more">
                 <a
+                  id="tribute-link"
                   href="https://www.ted.com/talks/elon_musk_the_mind_behind_tesla_spacex_solarcity#"
-                  target="_blank"
+                  target="_blank" rel="noopener noreferrer"
                   >Learn more</a
                 >
               </div>
@@ -98,6 +96,6 @@
           </div>
         </div>
       </div>
-    </section>
+    </main>
   </body>
 </html>
